@@ -31,7 +31,7 @@ npm run dev
 ## Deployment
 
 - GitHub Pages base path: `/nightshift-040-habitforge/`
-- Live URL: `https://<your-github-username>.github.io/nightshift-040-habitforge/`
+- Live URL: `https://obrera.github.io/nightshift-040-habitforge/`
 
 ## Challenge Reference
 
